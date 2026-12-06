@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Bistro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700&family=Noto+Serif+Georgian:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="header-inner">
+            <div class="logo">
+                Le Bistro
+                <small>BY IT STEP</small>
+            </div>
+
+            <nav>
+                <a href="#">მთავარი</a>
+                <a href="#menu">მენიუ</a>
+                <a href="#about">ჩვენ შესახებ</a>
+                <a href="#contact">კონტაქტი</a>
+            </nav>
+
+            <a href="#reservation" class="btn">მაგიდის დაჯავშნა</a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero-text">
+                <span class="subtitle">პარიზი • თბილისი</span>
+
+                <h1>ფრანგული სამზარეულო თბილისის გულში</h1>
+
+                <p>
+                    კლასიკური კერძები, მყუდრო ატმოსფერო და ახალი
+                    ინგრედიენტები — აღმოაჩინე საფრანგეთის გემო
+                    თბილისში.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn">მენიუს ნახვა</a>
+                    <a href="#reservation" class="btn-outline">დაჯავშნა</a>
+                </div>
+            </div>
+
+            <img src="https://srmsapi.stepacademy.ge/api/v1/learning/images/7" alt="ფრანგული კერძი">
+        </section>
+
+        <!-- უპირატესობები -->
+        <section class="features" id="about">
+
+            <h2 class="visually-hidden">ჩვენი უპირატესობები</h2>
+
+            <div class="features-list">
+
+                <article>
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-leaf"></i>
+                    </div>
+
+                    <h3>ახალი პროდუქტები</h3>
+                    <p>ხარისხიანი და ახალი ინგრედიენტები ყოველდღე.</p>
+                </article>
+
+                <article>
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-utensils"></i>
+                    </div>
+
+                    <h3>ფრანგი შეფი</h3>
+                    <p>კლასიკური ფრანგული კერძები განსაკუთრებული რეცეპტებით.</p>
+                </article>
+
+                <article>
+                    <div class="feature-icon">
+                        <i class="fa-regular fa-clock"></i>
+                    </div>
+
+                    <h3>ღიაა ყოველდღე</h3>
+                    <p>გელოდებით 12:00-დან 23:00-მდე.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- მენიუ -->
+        <section class="menu" id="menu">
+
+            <div class="section-heading">
+                <span class="subtitle">მენიუ</span>
+                <h2>შეფის რჩეული</h2>
+                <p>აღმოაჩინე ჩვენი განსაკუთრებული ფრანგული კერძები.</p>
+            </div>
+
+            <div class="menu-list">
+
+                <article class="menu-card">
+                    <img src="https://srmsapi.stepacademy.ge/api/v1/learning/images/8" alt="Duck Confit">
+
+                    <div class="card-content">
+                        <div class="card-heading">
+                            <h3>Duck Confit</h3>
+                            <strong>₾36</strong>
+                        </div>
+
+                        <p>ნელა მომზადებული იხვის ხორცი კარტოფილითა და მწვანილებით.</p>
+
+                        <a href="#reservation" class="btn-outline">დაჯავშნა</a>
+                    </div>
+                </article>
+
+                <article class="menu-card">
+                    <img src="https://srmsapi.stepacademy.ge/api/v1/learning/images/4" alt="Quiche Lorraine">
+
+                    <div class="card-content">
+                        <div class="card-heading">
+                            <h3>Quiche Lorraine</h3>
+                            <strong>₾15</strong>
+                        </div>
+
+                        <p>ტრადიციული ფრანგული ღვეზელი ყველითა და ნაღებით.</p>
+
+                        <a href="#reservation" class="btn-outline">დაჯავშნა</a>
+                    </div>
+                </article>
+
+                <article class="menu-card">
+                    <img src="https://srmsapi.stepacademy.ge/api/v1/learning/images/15" alt="Crème Brûlée">
+
+                    <div class="card-content">
+                        <div class="card-heading">
+                            <h3>Crème Brûlée</h3>
+                            <strong>₾13</strong>
+                        </div>
+
+                        <p>ვანილის კრემი ხრაშუნა კარამელის ზედაპირით.</p>
+
+                        <a href="#reservation" class="btn-outline">დაჯავშნა</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- დაჯავშნა -->
+        <section class="booking" id="reservation">
+
+            <div>
+                <h2>დაჯავშნე მაგიდა დღესვე</h2>
+                <p>გაატარე განსაკუთრებული საღამო ჩვენთან ერთად.</p>
+            </div>
+
+            <a href="#contact" class="booking-btn">მაგიდის დაჯავშნა</a>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+
+        <div class="footer-content">
+
+            <div class="footer-about">
+                <h3>Le Bistro</h3>
+                <p>ფრანგული ბისტრო თბილისში. კლასიკური სამზარეულო და მყუდრო გარემო.</p>
+            </div>
+
+            <div>
+                <h3>მისამართი</h3>
+                <p>ვაჟა-ფშაველას გამზ. 12</p>
+                <p>თბილისი</p>
+            </div>
+
+            <div>
+                <h3>სამუშაო საათები</h3>
+                <p>ორშ–პარ: 12:00–23:00</p>
+                <p>შაბ–კვ: 12:00–00:00</p>
+            </div>
+
+            <div>
+                <h3>კონტაქტი</h3>
+                <p>+995 32 200 00 00</p>
+                <p>hello@lebistro.ge</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Le Bistro. ყველა უფლება დაცულია.</p>
+
+            <div class="socials">
+                <a href="https://facebook.com" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="https://instagram.com" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="https://tiktok.com" aria-label="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+            </div>
+        </div>
+
+    </footer>
+
+</body>
+</html>
